@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Administrador - Central de Dados</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#008080;color:#000;font:13px Tahoma,"MS Sans Serif",Arial,sans-serif;padding:26px 20px 50px}.window{max-width:1080px;margin:auto;background:#c0c0c0;padding:4px;border:2px outset #eee;box-shadow:2px 2px #000}.titlebar{background:#000080;color:white;font-weight:bold;padding:5px 7px;display:flex;justify-content:space-between;align-items:center}header{padding:10px 16px 0}h1{font-size:24px;margin:8px 0}header p{margin:6px 0 14px}nav{padding:8px;background:#c0c0c0;border:2px outset #fff}a{color:#000080}main{padding:0 16px 16px}h2{font-size:14px;background:#000080;color:white;padding:6px 8px;margin:18px 0 8px}table{width:100%;border:2px inset white;border-collapse:separate;border-spacing:0;background:white;text-align:left}th{background:#c0c0c0;border:1px outset white}td{border:1px solid #aaa}th,td{padding:8px}form{border:2px groove white;padding:8px 14px 14px}form p{margin:8px 0}input,textarea{font:inherit;background:white;border:2px inset #eee;padding:5px;width:min(100%,430px)}button{font:inherit;background:#c0c0c0;border:2px outset white;padding:5px 14px;color:black}button:active{border-style:inset}button:disabled{color:#777;text-shadow:1px 1px white}hr{border:0;border-top:1px solid #808080;border-bottom:1px solid white}footer{border:2px inset white;margin:4px;padding:5px 8px}footer p{margin:0}code{font-family:"Courier New",monospace}small{color:#333}@media(max-width:600px){body{padding:8px}main,header{padding-left:6px;padding-right:6px}table{display:block;overflow-x:auto}th,td{white-space:nowrap}}
+</style></head>
+<body><div class="window"><div class="titlebar"><span>▣ Central de Dados - Administrador</span></div>
+<header><h1>Central de Dados</h1><p>Administrador / Painel de controle</p><nav><a href="#inicio">Início</a> | <a href="#aplicacoes">Aplicações</a> | <a href="#registros">Registros</a> | <a href="#nova">Nova aplicação</a></nav><hr></header>
+<main id="inicio">
+<h2>Visão geral</h2><p>Ambiente de demonstração | Dados fictícios</p>
+<table border="1" cellpadding="8" cellspacing="0"><thead><tr><th>Aplicações cadastradas</th><th>Conexões ativas</th><th>Registros recebidos</th></tr></thead><tbody><tr><td>2</td><td>0</td><td>3</td></tr></tbody></table>
+<h2 id="aplicacoes">Aplicações cadastradas</h2>
+<table border="1" cellpadding="6" cellspacing="0"><thead><tr><th>ID</th><th>Aplicação</th><th>Tipo</th><th>Status</th><th>Ações</th></tr></thead><tbody><tr><td>001</td><td>Minha API</td><td>REST</td><td>Desconectada</td><td><button disabled>Editar</button> <button disabled>Excluir</button></td></tr><tr><td>002</td><td>Sistema de vendas</td><td>REST</td><td>Desconectada</td><td><button disabled>Editar</button> <button disabled>Excluir</button></td></tr></tbody></table>
+<h2 id="nova">Cadastrar aplicação</h2>
+<form><p><label for="nome">Nome:</label><br><input id="nome" name="name" required></p><p><label for="url">URL da API:</label><br><input id="url" name="url" type="url" placeholder="https://api.exemplo.com"></p><p><label for="descricao">Descrição:</label><br><textarea id="descricao" name="description" rows="3" cols="35"></textarea></p><button type="button" disabled>Cadastrar</button> <button type="reset">Limpar</button></form>
+<h2 id="registros">Últimos dados recebidos</h2>
+<table border="1" cellpadding="6" cellspacing="0"><thead><tr><th>ID</th><th>Origem</th><th>Evento</th><th>Dados (JSON)</th></tr></thead><tbody><tr><td>003</td><td>Minha API</td><td>Cadastro</td><td><code>{"userId": 1}</code></td></tr><tr><td>002</td><td>Sistema de vendas</td><td>Venda</td><td><code>{"total": 150.00}</code></td></tr><tr><td>001</td><td>Minha API</td><td>Teste</td><td><code>{"status": "ok"}</code></td></tr></tbody></table>
+<p><small>Protótipo estático. Cadastro, edição, exclusão, autenticação e sincronização serão implementados no back-end.</small></p>
+</main><hr><footer><p>Central de Dados | Versão 0.1 | <a href="#inicio">Voltar ao topo</a></p></footer>
+</div></body></html>
